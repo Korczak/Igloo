@@ -5,7 +5,7 @@ SOURCES = {
     "Airbnb": os.environ.get("ICS_AIRBNB", ""),
     "Booking": os.environ.get("ICS_BOOKING", ""),
     "AlohaCamp": os.environ.get("ICS_ALOHACAMP", ""),
-    "Custom": "file:calendars/custom.ics",
+    "Custom": "file:calendars/custom.ical",
 }
 
 def load(src):
